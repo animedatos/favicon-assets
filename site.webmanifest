@@ -3,13 +3,13 @@
   "short_name": "MySite",
   "icons": [
     {
-      "src": "/web-app-manifest-192x192.png",
+      "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjX3x8xnHljyu4mwyIUCl0CcYqTVtKJRxeKe1gS9_5ZfTxS8b0TpbYHxNx3ElKgijxBrg-CD0OpXMxdOQLas2ApVP2-Bh7g7KxEE2MMmd3orrX0KxFPlCsbYh5E0EzNRQ4O8r3njnRxZ2emNPQXaolNGWvpjTjumD6iPiIl7Q0AD8pVU-zsmCUGyyC4DA/s1600/web-app-manifest-192x192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "maskable"
     },
     {
-      "src": "/web-app-manifest-512x512.png",
+      "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjyfLL3vmrZfnedqqS6t5svdMHgyrLiGI98-VEKjoNkd1_KPzX5BQb4rr1BLDHg8hLRbpIr5zVpDJj8-C1p_ramZ25LHWQhREzXEhVsa07PbEd9aFT_3Kk9dMovoJ13MF7eThRT30ya4bu3rnTBzYq5wuI2SovnH1LJgUonhOAasyqr-VgfZkA-C1ttbQ/s1600/web-app-manifest-512x512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
